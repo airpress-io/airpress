@@ -5,59 +5,67 @@
   <img alt="AirPress" src="assets/logo-light.svg" width="260">
 </picture>
 
-<h1>Le CMS à installer chez vous</h1>
+<h1>The CMS you install on your own server</h1>
 
-<p>Des pages composées par blocs, des thèmes et des plugins sans redémarrage,<br>et votre assistant IA qui fait évoluer le site en conversation.</p>
+<p>Pages built from blocks, themes and plugins without a restart,<br>7 languages built in, and your AI assistant shaping the site in conversation.</p>
 
-<p><img alt="version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence gratuite, propriétaire" src="https://img.shields.io/badge/licence-gratuite%2C%20propri%C3%A9taire-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
+<p><img alt="version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="languages 7" src="https://img.shields.io/badge/languages-7-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence free, proprietary" src="https://img.shields.io/badge/licence-free%2C%20proprietary-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
 
-<p><a href="https://airpress.io/fr/"><b>Site</b></a> &nbsp;·&nbsp; <a href="https://github.com/airpress-io/extensions"><b>Plugins et thèmes</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/airpress"><b>npm</b></a> &nbsp;·&nbsp; <a href="https://airpress.io/fr/contact"><b>Contact</b></a></p>
+<p><a href="https://airpress.io/en/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/airpress-io/extensions"><b>Plugins and themes</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/airpress"><b>npm</b></a> &nbsp;·&nbsp; <a href="https://airpress.io/en/contact"><b>Contact</b></a></p>
 
 </div>
 
-![L'éditeur visuel d'AirPress et un site en mode sombre](assets/banniere.webp)
+![The visual editor of AirPress and a site in dark mode](assets/banniere.webp)
 
-## Installation
+## Install
 
 ```bash
-npx airpress mon-site
+npx airpress my-site
 ```
 
-Le site est créé, démarré, et un assistant s'ouvre dans le navigateur : base de données (locale, MySQL/MariaDB ou PostgreSQL), nom du site, compte administrateur. Il faut [Node.js](https://nodejs.org) 22.18 ou plus récent, rien d'autre.
+The site is created and started, and a setup assistant opens in your browser: database (local, MySQL/MariaDB or PostgreSQL), site name, administrator account. All you need is [Node.js](https://nodejs.org) 22.18 or later.
 
-## Mise à jour
+## Languages
 
-Depuis le tableau de bord de votre site, ou avec `npm run update`. Il n'y a rien à télécharger ici.
+The admin, the editor, the e-mails and the public site come in 7 languages, with no plugin to add. Your content can be translated into each of them, by hand or by your AI assistant.
 
-## Aperçu
+## Update
 
-| Des thèmes à votre image | Des plugins sans redémarrage | Votre assistant IA aux commandes |
+From the dashboard of your site, or with `npm run update`. There is nothing to download here.
+
+## Preview
+
+| Themes that look like you | Plugins without a restart | Your AI assistant at the controls |
 |---|---|---|
-| ![Le choix d'un thème et ses réglages](assets/themes.webp) | ![La liste des plugins](assets/plugins.webp) | ![La connexion d'un assistant IA](assets/agents.webp) |
-| Une couleur suffit pour créer toute la palette, en clair et en sombre. | Newsletter, rendez-vous, redirections… activés en un clic. | Claude, ChatGPT, Gemini, Cursor… avec les droits que vous leur donnez. |
+| ![Choosing a theme and its settings](assets/themes.webp) | ![The list of plugins](assets/plugins.webp) | ![Connecting an AI assistant](assets/agents.webp) |
+| One colour is enough to build the whole palette, light and dark. | Newsletter, bookings, redirects… turned on in one click. | Claude, ChatGPT, Gemini, Cursor… with the rights you give them. |
 
 ## Versions
 
-**Version actuelle : 2.3.4**, du 1 janvier 2027. [Nouveautés](versions/2.3.4/README.md) · [Télécharger](latest/airpress.tgz) (3,7 Mo)
+**Current version: 2.3.4**, released 1 January 2027. [What's new](versions/2.3.4/README.md) · [Download](latest/airpress.tgz) (3.7 MB)
 
-| Version | Date | Taille | Paquet | Fiche signée |
+| Version | Date | Size | Package | Signed sheet |
 |---|---|---|---|---|
-| [2.3.4](versions/2.3.4/README.md) | 1 janvier 2027 | 3,7 Mo | [airpress-2.3.4.tgz](versions/2.3.4/airpress-2.3.4.tgz) | [json](versions/2.3.4/airpress-2.3.4.json) |
+| [2.3.4](versions/2.3.4/README.md) | 1 January 2027 | 3.7 MB | [airpress-2.3.4.tgz](versions/2.3.4/airpress-2.3.4.tgz) | [json](versions/2.3.4/airpress-2.3.4.json) |
 
-## Ce dépôt
+## Licence
 
-Il distribue les versions construites d'AirPress. Le code source n'y est pas.
+AirPress is free, including for commercial use, but it is not open source: its core belongs to D2R Solutions and may not be modified or forked. Plugins are free to use, modify and share. See the LICENSE file in the package.
+
+## This repository
+
+It distributes the built versions of AirPress. The source code is not here.
 
 ```text
-latest/               la version actuelle, toujours à la même adresse
-versions/<version>/   chaque version : paquet, fiche signée, nouveautés
-index.json            la liste des versions, lue par airpress.io
+latest/               the current version, always at the same address
+versions/<version>/   each version: package, signed sheet, what's new
+index.json            the list of versions, read by airpress.io
 ```
 
-Chaque fichier est accompagné d'une fiche `.json` signée (Ed25519) qui contient sa taille et son empreinte SHA-512. Votre site les vérifie avant toute mise à jour : un fichier modifié est refusé.
+Each file comes with a signed `.json` sheet (Ed25519) that holds its size and SHA-512 digest. Your site checks them before any update: a modified file is refused.
 
 ---
 
 <div align="center">
-  <sub>AirPress est édité par D2R Solutions · <a href="https://airpress.io/fr/">airpress.io</a> · <a href="https://airpress.io/fr/contact">Contact</a> · <a href="https://airpress.io/fr/mentions-legales">Mentions légales</a></sub>
+  <sub>AirPress is published by D2R Solutions · <a href="https://airpress.io/en/">airpress.io</a> · <a href="https://airpress.io/en/contact">Contact</a> · <a href="https://airpress.io/fr/mentions-legales">Legal notice</a></sub>
 </div>
