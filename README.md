@@ -7,9 +7,9 @@
 
 <h1>The CMS you install on your own server</h1>
 
-<p>Pages built from blocks, themes and plugins without a restart,<br>7 languages built in, and your AI assistant shaping the site in conversation.</p>
+<p>Pages built from blocks, themes and plugins without a restart,<br>47 languages built in, and your AI assistant shaping the site in conversation.</p>
 
-<p><img alt="version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="languages 7" src="https://img.shields.io/badge/languages-7-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence free, proprietary" src="https://img.shields.io/badge/licence-free%2C%20proprietary-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
+<p><img alt="version 2.3.4" src="https://img.shields.io/badge/version-2.3.4-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="languages 47" src="https://img.shields.io/badge/languages-47-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence free, proprietary" src="https://img.shields.io/badge/licence-free%2C%20proprietary-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
 
 <p><a href="https://airpress.io/en/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/airpress-io/extensions"><b>Plugins and themes</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/airpress"><b>npm</b></a> &nbsp;·&nbsp; <a href="https://airpress.io/en/contact"><b>Contact</b></a></p>
 
@@ -27,7 +27,7 @@ The site is created and started, and a setup assistant opens in your browser: da
 
 ## Languages
 
-The admin, the editor, the e-mails and the public site come in 7 languages, with no plugin to add. Your content can be translated into each of them, by hand or by your AI assistant.
+The admin, the editor, the e-mails and the public site come in 47 languages, with no plugin to add. Your content can be translated into each of them, by hand or by your AI assistant.
 
 ## Update
 
