@@ -9,7 +9,7 @@
 
 <p>Pages built from blocks, themes and plugins without a restart,<br>47 languages built in, and your AI assistant shaping the site in conversation.</p>
 
-<p><img alt="version 2.4.0" src="https://img.shields.io/badge/version-2.4.0-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="languages 47" src="https://img.shields.io/badge/languages-47-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence free, proprietary" src="https://img.shields.io/badge/licence-free%2C%20proprietary-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
+<p><img alt="version 2.5.0" src="https://img.shields.io/badge/version-2.5.0-4d7c0f?style=flat-square&labelColor=111111"> <img alt="Node.js 22.18+" src="https://img.shields.io/badge/Node.js-22.18%2B-4d7c0f?style=flat-square&labelColor=111111"> <img alt="languages 47" src="https://img.shields.io/badge/languages-47-4d7c0f?style=flat-square&labelColor=111111"> <img alt="licence free, proprietary" src="https://img.shields.io/badge/licence-free%2C%20proprietary-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
 
 <p><a href="https://airpress.io/en/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/airpress-io/extensions"><b>Plugins and themes</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/airpress"><b>npm</b></a> &nbsp;·&nbsp; <a href="https://airpress.io/en/contact"><b>Contact</b></a></p>
 
@@ -42,10 +42,11 @@ From the dashboard of your site, or with `npm run update`. There is nothing to d
 
 ## Versions
 
-**Current version: 2.4.0**, released 1 January 2027. [What's new](versions/2.4.0/README.md) · [Download](latest/airpress.tgz) (7.3 MB)
+**Current version: 2.5.0**, released 2 January 2027. [What's new](versions/2.5.0/README.md) · [Download](latest/airpress.tgz) (7.0 MB)
 
 | Version | Date | Size | Package | Signed sheet |
 |---|---|---|---|---|
+| [2.5.0](versions/2.5.0/README.md) | 2 January 2027 | 7.0 MB | [airpress-2.5.0.tgz](versions/2.5.0/airpress-2.5.0.tgz) | [json](versions/2.5.0/airpress-2.5.0.json) |
 | [2.4.0](versions/2.4.0/README.md) | 1 January 2027 | 7.3 MB | [airpress-2.4.0.tgz](versions/2.4.0/airpress-2.4.0.tgz) | [json](versions/2.4.0/airpress-2.4.0.json) |
 | [2.3.4](versions/2.3.4/README.md) | 1 January 2027 | 3.7 MB | [airpress-2.3.4.tgz](versions/2.3.4/airpress-2.3.4.tgz) | [json](versions/2.3.4/airpress-2.3.4.json) |
 
